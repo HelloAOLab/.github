@@ -16,7 +16,7 @@ AO Lab is a 501(c)(3) nonprofit that builds free Scripture tools and gives them 
 
 A Bible for reading together, anywhere you can share a link. Open it and start reading, with no download, account, or ads.
 
-Ministries use it to share passages by link or QR code, build playlists of Scripture and teaching, lead live group sessions, and offer a Bible under their own name and branding.
+Anyone can use it to share passages by link or QR code, build playlists of Scripture and teaching, lead live group sessions, and offer a Bible under their own name and branding.
 
 [Read now](https://seedbible.org) · [Source](https://github.com/HelloAOLab/seed-bible) · [Roadmap](https://helloao.org/seed-bible-roadmap) · [For ministries](https://helloao.org/our-approach)
 
@@ -24,9 +24,7 @@ Ministries use it to share passages by link or QR code, build playlists of Scrip
 
 More than 1,500 Bible translations in about 1,100 languages, served as plain JSON. There are no API keys and no rate limits.
 
-```bash
-curl https://bible.helloao.org/api/BSB/GEN/1.json
-```
+Anyone can use it to add scripture to their own app or website, with no account or request limits.
 
 [Docs](https://bible.helloao.org/docs) · [Source](https://github.com/HelloAOLab/bible-api) · [Why it's free](https://helloao.org/free-api)
 
